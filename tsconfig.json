@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@constants/*": ["constants/*"],
+      "@components/*": ["component/*"],
+      "@utils/*": ["utils/*"],
+      "@context/*": ["context/*"],
+      "@theme/*": ["theme/*"],
+      "@hooks/*": ["hooks/*"],
+      "@screens/*": ["screens/*"],
+      "@navigation/*": ["navigation/*"],
+      "@config/*": ["config/*"],
+    }
+  },
+  "extends": "expo/tsconfig.base"
+}
